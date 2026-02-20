@@ -1,0 +1,441 @@
+degree,specialization,cgpa,year_of_completion,job
+B.Tech,CS,8.5,2019,Business Analyst
+B.Tech,CS,7.1,2020,Software Developer
+B.Tech,CS,8.9,2024,Business Analyst
+B.Tech,CS,9.5,2019,Business Analyst
+B.Tech,CS,7.6,2019,Software Developer
+B.Tech,CS,6.9,2023,Business Analyst
+B.Tech,CS,6.1,2020,Business Analyst
+B.Tech,CS,8.5,2023,DevOps / Cloud Engineer
+B.Tech,CS,6.9,2023,DevOps / Cloud Engineer
+B.Tech,CS,9.2,2019,Software Developer
+B.Tech,CS,8.7,2021,DevOps / Cloud Engineer
+B.Tech,CS,6.6,2021,Software Developer
+B.Tech,CS,6.4,2019,DevOps / Cloud Engineer
+B.Tech,CS,9.3,2023,DevOps / Cloud Engineer
+B.Tech,CS,9.1,2024,DevOps / Cloud Engineer
+B.Tech,CS,8.1,2022,Software Developer
+B.Tech,CS,8.2,2024,Business Analyst
+B.Tech,CS,9.5,2021,Business Analyst
+B.Tech,AI,6.7,2019,Machine Learning Engineer
+B.Tech,AI,8.6,2021,Machine Learning Engineer
+B.Tech,AI,9.3,2019,Data Scientist
+B.Tech,AI,7.1,2024,Data Scientist
+B.Tech,AI,6.6,2021,Machine Learning Engineer
+B.Tech,AI,8.6,2024,Research Scientist
+B.Tech,AI,8.5,2023,Research Scientist
+B.Tech,AI,6.7,2024,Machine Learning Engineer
+B.Tech,AI,6.6,2022,Data Scientist
+B.Tech,AI,9.9,2024,Research Scientist
+B.Tech,AI,8.2,2024,Data Scientist
+B.Tech,AI,9.3,2019,Machine Learning Engineer
+B.Tech,IT,9.2,2021,DevOps / Cloud Engineer
+B.Tech,IT,7.0,2020,Cybersecurity Analyst
+B.Tech,IT,9.4,2021,Software Developer
+B.Tech,IT,8.6,2022,Cybersecurity Analyst
+B.Tech,IT,7.8,2021,Software Developer
+B.Tech,IT,7.0,2023,Cybersecurity Analyst
+B.Tech,IT,7.0,2023,DevOps / Cloud Engineer
+B.Tech,IT,9.5,2022,DevOps / Cloud Engineer
+B.Tech,IT,6.9,2020,Cybersecurity Analyst
+B.Tech,IT,7.9,2019,Software Developer
+B.Tech,Mechanical,6.6,2020,Research Scientist
+B.Tech,Mechanical,7.6,2019,Business Analyst
+B.Tech,Mechanical,7.5,2022,Research Scientist
+B.Tech,Mechanical,7.0,2023,Civil / Mechanical Engineer
+B.Tech,Mechanical,8.7,2019,Research Scientist
+B.Tech,Mechanical,9.5,2021,Research Scientist
+B.Tech,Mechanical,7.3,2021,Business Analyst
+B.Tech,Mechanical,6.6,2019,Research Scientist
+B.Tech,Mechanical,9.4,2021,Research Scientist
+B.Tech,Mechanical,9.0,2023,Civil / Mechanical Engineer
+B.Tech,Civil,9.4,2021,Operations Manager
+B.Tech,Civil,8.0,2020,Civil / Mechanical Engineer
+B.Tech,Civil,7.5,2020,Operations Manager
+B.Tech,Civil,9.7,2023,Civil / Mechanical Engineer
+B.Tech,Civil,8.3,2022,Civil / Mechanical Engineer
+B.Tech,Civil,6.4,2021,Business Analyst
+B.Tech,Civil,6.9,2020,Operations Manager
+B.Tech,Civil,9.7,2019,Operations Manager
+B.Tech,Civil,7.9,2019,Operations Manager
+B.Tech,Electronics,9.0,2020,Research Scientist
+B.Tech,Electronics,7.9,2023,Hardware / Embedded Engineer
+B.Tech,Electronics,7.0,2023,Civil / Mechanical Engineer
+B.Tech,Electronics,9.8,2023,Research Scientist
+B.Tech,Electronics,8.7,2024,Civil / Mechanical Engineer
+B.Tech,Electronics,7.6,2024,Research Scientist
+B.Tech,Electronics,7.5,2023,Civil / Mechanical Engineer
+B.Tech,Electronics,6.5,2020,Hardware / Embedded Engineer
+MBA,Finance,7.3,2023,Operations Manager
+MBA,Finance,6.9,2020,Financial Analyst
+MBA,Finance,6.3,2024,Financial Analyst
+MBA,Finance,6.9,2019,Business Analyst
+MBA,Finance,6.3,2020,Business Analyst
+MBA,Finance,8.6,2020,Operations Manager
+MBA,Finance,6.5,2023,Operations Manager
+MBA,Finance,7.8,2022,Business Analyst
+MBA,Finance,6.7,2019,Operations Manager
+MBA,Finance,7.7,2022,Business Analyst
+MBA,Finance,7.8,2024,Financial Analyst
+MBA,Finance,8.6,2024,Financial Analyst
+MBA,Marketing,6.2,2024,Business Analyst
+MBA,Marketing,9.1,2019,Marketing Manager
+MBA,Marketing,6.7,2023,Business Analyst
+MBA,Marketing,6.5,2020,Business Analyst
+MBA,Marketing,7.8,2019,Business Analyst
+MBA,Marketing,9.2,2023,Marketing Manager
+MBA,Marketing,6.2,2023,Marketing Manager
+MBA,Marketing,9.8,2020,Marketing Manager
+MBA,Marketing,7.6,2022,Marketing Manager
+MBA,Marketing,9.4,2019,Marketing Manager
+MBA,Marketing,7.5,2022,Business Analyst
+MBA,HR,9.6,2022,Operations Manager
+MBA,HR,7.6,2024,Business Analyst
+MBA,HR,8.6,2022,HR Manager
+MBA,HR,6.7,2020,HR Manager
+MBA,HR,8.3,2023,HR Manager
+MBA,HR,8.9,2019,HR Manager
+MBA,HR,8.3,2023,Business Analyst
+MBA,HR,6.6,2023,HR Manager
+MBA,HR,9.3,2019,Business Analyst
+MBA,Operations,6.3,2020,Business Analyst
+MBA,Operations,6.5,2023,Operations Manager
+MBA,Operations,8.3,2019,Financial Analyst
+MBA,Operations,6.3,2024,Financial Analyst
+MBA,Operations,8.2,2021,Business Analyst
+MBA,Operations,6.8,2024,Business Analyst
+MBA,Operations,6.9,2022,Operations Manager
+MBA,Operations,8.6,2021,Business Analyst
+MBA,Business Analytics,7.2,2019,Business Analyst
+MBA,Business Analytics,7.8,2023,Business Analyst
+MBA,Business Analytics,6.3,2020,Financial Analyst
+MBA,Business Analytics,7.0,2021,Business Analyst
+MBA,Business Analytics,9.4,2021,Data Analyst
+MBA,Business Analytics,6.6,2023,Financial Analyst
+MBA,Business Analytics,7.2,2024,Financial Analyst
+MBA,Business Analytics,6.0,2023,Data Analyst
+MBA,Information Technology,9.6,2019,Business Analyst
+MBA,Information Technology,7.0,2019,Operations Manager
+MBA,Information Technology,8.2,2021,DevOps / Cloud Engineer
+MBA,Information Technology,8.4,2024,DevOps / Cloud Engineer
+MBA,Information Technology,6.8,2024,DevOps / Cloud Engineer
+MBA,Information Technology,8.0,2021,Business Analyst
+MBA,Information Technology,6.4,2022,DevOps / Cloud Engineer
+B.Sc.,Computer Science,6.2,2021,Software Developer
+B.Sc.,Computer Science,8.5,2021,Software Developer
+B.Sc.,Computer Science,8.9,2023,Data Analyst
+B.Sc.,Computer Science,7.7,2019,Software Developer
+B.Sc.,Computer Science,6.3,2024,Software Developer
+B.Sc.,Computer Science,8.1,2021,Data Analyst
+B.Sc.,Computer Science,8.2,2022,Software Developer
+B.Sc.,Computer Science,6.2,2021,Software Developer
+B.Sc.,Computer Science,9.5,2020,Data Analyst
+B.Sc.,Computer Science,7.0,2019,Web Developer
+B.Sc.,Data Science,9.0,2022,Machine Learning Engineer
+B.Sc.,Data Science,8.9,2020,Data Analyst
+B.Sc.,Data Science,9.8,2020,Data Scientist
+B.Sc.,Data Science,6.1,2024,Data Scientist
+B.Sc.,Data Science,9.1,2022,Machine Learning Engineer
+B.Sc.,Data Science,9.4,2020,Data Scientist
+B.Sc.,Data Science,6.6,2024,Data Analyst
+B.Sc.,Data Science,7.5,2019,Data Scientist
+B.Sc.,Data Science,6.9,2022,Data Scientist
+B.Sc.,Data Science,7.2,2020,Data Analyst
+B.Sc.,Data Science,6.1,2020,Data Scientist
+B.Sc.,Data Science,7.3,2019,Data Scientist
+B.Sc.,Statistics,7.4,2023,Research Scientist
+B.Sc.,Statistics,8.7,2023,Research Scientist
+B.Sc.,Statistics,9.7,2019,Research Scientist
+B.Sc.,Statistics,6.7,2021,Data Analyst
+B.Sc.,Statistics,6.4,2022,Research Scientist
+B.Sc.,Statistics,8.8,2021,Research Scientist
+B.Sc.,Statistics,8.4,2023,Data Analyst
+B.Sc.,Statistics,7.5,2023,Data Analyst
+B.Sc.,Mathematics,7.0,2024,Financial Analyst
+B.Sc.,Mathematics,6.0,2023,Research Scientist
+B.Sc.,Mathematics,8.8,2024,Research Scientist
+B.Sc.,Mathematics,8.6,2021,Financial Analyst
+B.Sc.,Mathematics,6.3,2024,Financial Analyst
+B.Sc.,Mathematics,8.4,2024,Data Analyst
+B.Sc.,Mathematics,8.8,2021,Research Scientist
+B.Sc.,Mathematics,7.2,2022,Financial Analyst
+B.Sc.,Physics,7.6,2021,Hardware / Embedded Engineer
+B.Sc.,Physics,6.5,2022,Hardware / Embedded Engineer
+B.Sc.,Physics,9.7,2024,Hardware / Embedded Engineer
+B.Sc.,Physics,9.5,2023,Hardware / Embedded Engineer
+B.Sc.,Physics,7.2,2023,Research Scientist
+B.Sc.,Physics,7.2,2020,Data Analyst
+B.Sc.,Physics,9.1,2023,Hardware / Embedded Engineer
+B.Sc.,Chemistry,7.3,2022,Data Analyst
+B.Sc.,Chemistry,8.6,2023,Data Analyst
+B.Sc.,Chemistry,9.1,2024,Research Scientist
+B.Sc.,Chemistry,8.6,2021,Operations Manager
+B.Sc.,Chemistry,8.6,2023,Data Analyst
+B.Sc.,Chemistry,6.4,2020,Operations Manager
+M.Tech,CS,7.2,2020,Software Developer
+M.Tech,CS,6.1,2020,DevOps / Cloud Engineer
+M.Tech,CS,8.4,2019,DevOps / Cloud Engineer
+M.Tech,CS,7.6,2024,Research Scientist
+M.Tech,CS,6.8,2024,DevOps / Cloud Engineer
+M.Tech,CS,7.9,2020,Software Developer
+M.Tech,CS,8.6,2019,Software Developer
+M.Tech,CS,9.0,2020,Software Developer
+M.Tech,CS,9.1,2024,Research Scientist
+M.Tech,CS,7.8,2023,Software Developer
+M.Tech,CS,9.6,2019,DevOps / Cloud Engineer
+M.Tech,CS,6.5,2022,Research Scientist
+M.Tech,AI,8.1,2023,Research Scientist
+M.Tech,AI,7.2,2022,Research Scientist
+M.Tech,AI,9.2,2023,Data Scientist
+M.Tech,AI,9.2,2023,Data Scientist
+M.Tech,AI,9.5,2024,Data Scientist
+M.Tech,AI,7.8,2020,Research Scientist
+M.Tech,AI,7.1,2023,Data Scientist
+M.Tech,AI,8.4,2021,Data Scientist
+M.Tech,AI,6.3,2021,Machine Learning Engineer
+M.Tech,AI,7.1,2021,Research Scientist
+M.Tech,AI,6.3,2020,Machine Learning Engineer
+M.Tech,Data Engineering,7.5,2020,Data Scientist
+M.Tech,Data Engineering,6.8,2022,DevOps / Cloud Engineer
+M.Tech,Data Engineering,7.3,2022,DevOps / Cloud Engineer
+M.Tech,Data Engineering,6.2,2022,DevOps / Cloud Engineer
+M.Tech,Data Engineering,9.5,2023,Data Scientist
+M.Tech,Data Engineering,6.1,2023,DevOps / Cloud Engineer
+M.Tech,Data Engineering,7.9,2021,DevOps / Cloud Engineer
+M.Tech,Data Engineering,8.9,2022,Data Scientist
+M.Tech,Data Engineering,8.9,2023,Data Scientist
+M.Tech,VLSI,9.5,2022,Hardware / Embedded Engineer
+M.Tech,VLSI,7.1,2022,Hardware / Embedded Engineer
+M.Tech,VLSI,7.5,2024,Civil / Mechanical Engineer
+M.Tech,VLSI,9.1,2024,Hardware / Embedded Engineer
+M.Tech,VLSI,9.3,2020,Civil / Mechanical Engineer
+M.Tech,VLSI,8.1,2022,Civil / Mechanical Engineer
+M.Tech,VLSI,8.2,2019,Hardware / Embedded Engineer
+M.Tech,Robotics,8.5,2020,Research Scientist
+M.Tech,Robotics,6.7,2021,Research Scientist
+M.Tech,Robotics,7.3,2022,Research Scientist
+M.Tech,Robotics,7.3,2022,Research Scientist
+M.Tech,Robotics,8.9,2022,Research Scientist
+M.Tech,Robotics,9.3,2022,Hardware / Embedded Engineer
+M.Tech,Robotics,8.9,2019,Research Scientist
+M.Tech,Cybersecurity,6.9,2019,Software Developer
+M.Tech,Cybersecurity,6.2,2019,Cybersecurity Analyst
+M.Tech,Cybersecurity,6.8,2019,Software Developer
+M.Tech,Cybersecurity,6.6,2020,DevOps / Cloud Engineer
+M.Tech,Cybersecurity,8.6,2023,Cybersecurity Analyst
+M.Tech,Cybersecurity,7.8,2021,DevOps / Cloud Engineer
+M.Tech,Cybersecurity,6.7,2023,Software Developer
+M.Tech,Cybersecurity,8.8,2020,DevOps / Cloud Engineer
+BCA,Computer Applications,6.4,2019,Web Developer
+BCA,Computer Applications,8.2,2022,Web Developer
+BCA,Computer Applications,9.7,2020,Software Developer
+BCA,Computer Applications,8.3,2024,Software Developer
+BCA,Computer Applications,6.4,2021,Business Analyst
+BCA,Computer Applications,8.3,2019,Business Analyst
+BCA,Computer Applications,9.1,2021,Business Analyst
+BCA,Computer Applications,7.7,2021,Software Developer
+BCA,Computer Applications,8.0,2021,Software Developer
+BCA,Computer Applications,9.3,2022,Software Developer
+BCA,Data Analytics,7.7,2021,Data Scientist
+BCA,Data Analytics,9.5,2022,Data Scientist
+BCA,Data Analytics,6.6,2020,Data Scientist
+BCA,Data Analytics,8.0,2024,Business Analyst
+BCA,Data Analytics,8.4,2023,Business Analyst
+BCA,Data Analytics,7.8,2024,Data Scientist
+BCA,Data Analytics,7.0,2020,Data Analyst
+BCA,Data Analytics,7.1,2022,Data Analyst
+BCA,Data Analytics,8.9,2023,Data Scientist
+BCA,Cloud Computing,8.6,2021,DevOps / Cloud Engineer
+BCA,Cloud Computing,7.9,2021,DevOps / Cloud Engineer
+BCA,Cloud Computing,7.9,2021,Software Developer
+BCA,Cloud Computing,7.3,2023,Cybersecurity Analyst
+BCA,Cloud Computing,9.4,2023,DevOps / Cloud Engineer
+BCA,Cloud Computing,8.0,2020,DevOps / Cloud Engineer
+BCA,Cloud Computing,6.9,2022,Software Developer
+BCA,Cloud Computing,8.2,2020,Cybersecurity Analyst
+BCA,Cybersecurity,7.9,2024,DevOps / Cloud Engineer
+BCA,Cybersecurity,7.7,2019,Cybersecurity Analyst
+BCA,Cybersecurity,7.1,2022,Software Developer
+BCA,Cybersecurity,6.9,2024,Software Developer
+BCA,Cybersecurity,7.4,2023,Software Developer
+BCA,Cybersecurity,7.3,2024,Software Developer
+BCA,Cybersecurity,7.3,2024,DevOps / Cloud Engineer
+BCA,Cybersecurity,7.1,2021,Cybersecurity Analyst
+BCA,Web Development,6.5,2020,Software Developer
+BCA,Web Development,6.5,2023,Business Analyst
+BCA,Web Development,6.7,2020,Business Analyst
+BCA,Web Development,7.9,2024,Business Analyst
+BCA,Web Development,9.8,2023,Business Analyst
+BCA,Web Development,7.1,2019,Web Developer
+BCA,Web Development,7.2,2021,Web Developer
+MCA,Software Engineering,7.2,2024,Web Developer
+MCA,Software Engineering,6.5,2019,Software Developer
+MCA,Software Engineering,8.2,2024,Software Developer
+MCA,Software Engineering,8.5,2022,Software Developer
+MCA,Software Engineering,9.4,2023,DevOps / Cloud Engineer
+MCA,Software Engineering,7.8,2022,DevOps / Cloud Engineer
+MCA,Software Engineering,6.7,2019,DevOps / Cloud Engineer
+MCA,Software Engineering,9.7,2022,Software Developer
+MCA,Software Engineering,9.2,2022,DevOps / Cloud Engineer
+MCA,Software Engineering,6.3,2024,Web Developer
+MCA,Cloud Computing,6.2,2020,Software Developer
+MCA,Cloud Computing,9.7,2019,DevOps / Cloud Engineer
+MCA,Cloud Computing,6.5,2022,Software Developer
+MCA,Cloud Computing,8.3,2023,DevOps / Cloud Engineer
+MCA,Cloud Computing,9.0,2022,Cybersecurity Analyst
+MCA,Cloud Computing,9.5,2021,Software Developer
+MCA,Cloud Computing,9.9,2021,Software Developer
+MCA,Cloud Computing,8.4,2023,Software Developer
+MCA,Cloud Computing,6.4,2020,Software Developer
+MCA,Data Science,6.8,2024,Data Scientist
+MCA,Data Science,6.6,2020,Data Analyst
+MCA,Data Science,6.3,2019,Machine Learning Engineer
+MCA,Data Science,7.8,2023,Machine Learning Engineer
+MCA,Data Science,7.1,2020,Machine Learning Engineer
+MCA,Data Science,8.8,2024,Machine Learning Engineer
+MCA,Data Science,6.3,2020,Machine Learning Engineer
+MCA,Data Science,9.1,2024,Data Analyst
+MCA,Data Science,8.6,2020,Machine Learning Engineer
+MCA,Data Science,6.4,2020,Data Analyst
+MCA,Cybersecurity,6.6,2021,Cybersecurity Analyst
+MCA,Cybersecurity,6.3,2020,DevOps / Cloud Engineer
+MCA,Cybersecurity,8.3,2023,DevOps / Cloud Engineer
+MCA,Cybersecurity,7.7,2022,Software Developer
+MCA,Cybersecurity,7.2,2022,DevOps / Cloud Engineer
+MCA,Cybersecurity,8.0,2022,DevOps / Cloud Engineer
+MCA,Cybersecurity,6.3,2019,DevOps / Cloud Engineer
+MCA,Cybersecurity,8.9,2023,DevOps / Cloud Engineer
+MCA,AI,6.1,2020,Research Scientist
+MCA,AI,9.3,2023,Research Scientist
+MCA,AI,9.7,2024,Data Scientist
+MCA,AI,8.2,2020,Data Scientist
+MCA,AI,8.0,2022,Data Scientist
+MCA,AI,6.7,2023,Data Scientist
+MCA,AI,8.5,2022,Machine Learning Engineer
+MCA,AI,7.8,2022,Data Scientist
+B.Com,Accounting,7.3,2019,Financial Analyst
+B.Com,Accounting,7.3,2024,Business Analyst
+B.Com,Accounting,7.1,2022,Operations Manager
+B.Com,Accounting,6.1,2019,Business Analyst
+B.Com,Accounting,7.0,2019,Business Analyst
+B.Com,Accounting,9.4,2019,Operations Manager
+B.Com,Accounting,9.4,2022,Business Analyst
+B.Com,Accounting,6.2,2023,Business Analyst
+B.Com,Accounting,8.4,2022,Operations Manager
+B.Com,Accounting,7.7,2019,Financial Analyst
+B.Com,Finance,7.0,2020,Business Analyst
+B.Com,Finance,7.7,2024,Business Analyst
+B.Com,Finance,6.5,2024,Operations Manager
+B.Com,Finance,9.1,2024,Financial Analyst
+B.Com,Finance,7.2,2019,Operations Manager
+B.Com,Finance,7.6,2020,Financial Analyst
+B.Com,Finance,7.8,2019,Operations Manager
+B.Com,Finance,9.2,2022,Operations Manager
+B.Com,Finance,7.1,2024,Business Analyst
+B.Com,Finance,7.6,2022,Business Analyst
+B.Com,Taxation,7.0,2023,Financial Analyst
+B.Com,Taxation,7.5,2023,Operations Manager
+B.Com,Taxation,8.9,2020,Financial Analyst
+B.Com,Taxation,7.1,2022,Business Analyst
+B.Com,Taxation,9.6,2023,Business Analyst
+B.Com,Taxation,9.2,2021,Operations Manager
+B.Com,Taxation,7.2,2023,Operations Manager
+B.Com,Taxation,9.9,2022,Financial Analyst
+B.Com,Banking,7.7,2022,Operations Manager
+B.Com,Banking,7.3,2023,Operations Manager
+B.Com,Banking,7.8,2021,Financial Analyst
+B.Com,Banking,9.8,2020,Business Analyst
+B.Com,Banking,7.5,2022,Financial Analyst
+B.Com,Banking,7.2,2022,Business Analyst
+B.Com,Banking,9.6,2022,Operations Manager
+B.Com,Banking,9.9,2024,Financial Analyst
+B.Com,Business Management,7.9,2019,Operations Manager
+B.Com,Business Management,8.0,2023,Business Analyst
+B.Com,Business Management,9.4,2022,Operations Manager
+B.Com,Business Management,8.1,2022,Operations Manager
+B.Com,Business Management,8.8,2022,Marketing Manager
+B.Com,Business Management,9.8,2019,Business Analyst
+B.Com,Business Management,9.0,2021,Business Analyst
+B.Com,Business Management,8.4,2022,Marketing Manager
+M.Sc.,Data Science,6.3,2021,Research Scientist
+M.Sc.,Data Science,9.4,2022,Machine Learning Engineer
+M.Sc.,Data Science,8.4,2022,Research Scientist
+M.Sc.,Data Science,6.1,2019,Data Scientist
+M.Sc.,Data Science,8.5,2021,Data Scientist
+M.Sc.,Data Science,8.9,2022,Data Scientist
+M.Sc.,Data Science,9.0,2024,Data Scientist
+M.Sc.,Data Science,7.7,2024,Machine Learning Engineer
+M.Sc.,Data Science,9.5,2019,Machine Learning Engineer
+M.Sc.,Data Science,9.1,2021,Machine Learning Engineer
+M.Sc.,Statistics,7.5,2020,Data Analyst
+M.Sc.,Statistics,8.1,2023,Financial Analyst
+M.Sc.,Statistics,9.1,2020,Data Analyst
+M.Sc.,Statistics,6.3,2022,Financial Analyst
+M.Sc.,Statistics,8.7,2022,Financial Analyst
+M.Sc.,Statistics,6.6,2022,Financial Analyst
+M.Sc.,Statistics,7.0,2021,Financial Analyst
+M.Sc.,Statistics,6.0,2022,Research Scientist
+M.Sc.,AI,8.6,2020,Machine Learning Engineer
+M.Sc.,AI,7.7,2021,Research Scientist
+M.Sc.,AI,7.2,2022,Research Scientist
+M.Sc.,AI,7.0,2021,Machine Learning Engineer
+M.Sc.,AI,9.9,2022,Machine Learning Engineer
+M.Sc.,AI,6.9,2023,Data Scientist
+M.Sc.,AI,8.2,2024,Data Scientist
+M.Sc.,AI,6.1,2024,Data Scientist
+M.Sc.,AI,7.1,2023,Research Scientist
+M.Sc.,Mathematics,9.0,2019,Financial Analyst
+M.Sc.,Mathematics,8.9,2021,Data Analyst
+M.Sc.,Mathematics,8.4,2021,Data Analyst
+M.Sc.,Mathematics,8.5,2023,Research Scientist
+M.Sc.,Mathematics,8.6,2024,Financial Analyst
+M.Sc.,Mathematics,8.7,2020,Financial Analyst
+M.Sc.,Mathematics,6.4,2024,Financial Analyst
+M.Sc.,Bioinformatics,6.2,2022,Research Scientist
+M.Sc.,Bioinformatics,8.3,2024,Research Scientist
+M.Sc.,Bioinformatics,6.4,2021,Data Analyst
+M.Sc.,Bioinformatics,8.9,2020,Research Scientist
+M.Sc.,Bioinformatics,6.5,2023,Data Analyst
+M.Sc.,Bioinformatics,8.1,2021,Research Scientist
+B.E.,CS,7.0,2022,DevOps / Cloud Engineer
+B.E.,CS,8.9,2021,Software Developer
+B.E.,CS,7.8,2019,Software Developer
+B.E.,CS,8.9,2020,Business Analyst
+B.E.,CS,8.8,2022,Business Analyst
+B.E.,CS,7.4,2022,Software Developer
+B.E.,CS,7.0,2019,DevOps / Cloud Engineer
+B.E.,CS,7.4,2024,Business Analyst
+B.E.,CS,7.0,2022,Business Analyst
+B.E.,CS,9.7,2019,Business Analyst
+B.E.,Electronics,6.9,2019,Software Developer
+B.E.,Electronics,9.4,2023,Research Scientist
+B.E.,Electronics,9.6,2020,Software Developer
+B.E.,Electronics,6.2,2022,Software Developer
+B.E.,Electronics,7.2,2022,Hardware / Embedded Engineer
+B.E.,Electronics,6.5,2019,Research Scientist
+B.E.,Electronics,9.9,2019,Hardware / Embedded Engineer
+B.E.,Electronics,6.9,2023,Hardware / Embedded Engineer
+B.E.,Mechanical,7.5,2021,Research Scientist
+B.E.,Mechanical,9.7,2024,Research Scientist
+B.E.,Mechanical,7.6,2024,Research Scientist
+B.E.,Mechanical,6.6,2022,Research Scientist
+B.E.,Mechanical,6.4,2022,Research Scientist
+B.E.,Mechanical,7.6,2021,Civil / Mechanical Engineer
+B.E.,Mechanical,8.7,2020,Operations Manager
+B.E.,Mechanical,7.7,2020,Operations Manager
+B.E.,Mechanical,6.4,2024,Operations Manager
+B.E.,Civil,8.1,2024,Operations Manager
+B.E.,Civil,6.2,2021,Civil / Mechanical Engineer
+B.E.,Civil,9.8,2022,Civil / Mechanical Engineer
+B.E.,Civil,8.6,2024,Business Analyst
+B.E.,Civil,8.3,2019,Civil / Mechanical Engineer
+B.E.,Civil,9.1,2020,Civil / Mechanical Engineer
+B.E.,Civil,9.1,2020,Civil / Mechanical Engineer
+B.E.,Civil,9.2,2023,Civil / Mechanical Engineer
+B.E.,Electrical,8.3,2020,Hardware / Embedded Engineer
+B.E.,Electrical,9.0,2023,Civil / Mechanical Engineer
+B.E.,Electrical,7.1,2020,Civil / Mechanical Engineer
+B.E.,Electrical,8.1,2020,Civil / Mechanical Engineer
+B.E.,Electrical,8.6,2019,Civil / Mechanical Engineer
+B.E.,Electrical,6.1,2020,Research Scientist
+B.E.,Electrical,7.3,2020,Hardware / Embedded Engineer

@@ -1,0 +1,84 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  id            String    @id @default(uuid())
+  email         String    @unique
+  name          String?
+  password      String?   // Hashed password for credentials auth
+  role          Role      @default(USER)
+  createdAt      DateTime            @default(now())
+  isEducationComplete Boolean             @default(false)
+  // Relations
+  education      Education[]
+  certifications Certification[]
+  predictions    PredictionHistory[]
+  adminLogs      AdminLogs[]         @relation("AdminLogsByAdmin")
+  targetedAdminLogs AdminLogs[]      @relation("AdminLogsTarget")
+}
+
+model Education {
+  id               String    @id @default(uuid())
+  userId           String
+  degree           String
+  specialization   String
+  university       String
+  cgpa             Float
+  yearOfCompletion Int
+  
+  // Relations
+  user User @relation(fields: [userId], references: [id])
+}
+
+model Certification {
+  id             String @id @default(uuid())
+  userId         String
+  certName       String
+  issuingOrg     String?
+  issueDate      DateTime?
+
+  // Relations
+  user User @relation(fields: [userId], references: [id])
+}
+
+model PredictionHistory {
+  id              String   @id @default(uuid())
+  userId          String
+  predictedRoles  String   // JSON string or comma-separated roles
+  confidenceScores String   // JSON string or comma-separated scores
+  degree          String
+  specialization   String
+  createdAt       DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id])
+}
+
+model AdminLogs {
+  id          String   @id @default(uuid())
+  adminId     String
+  targetUserId String
+  actionType  String
+  timestamp   DateTime @default(now())
+
+  // Relations
+  admin      User @relation("AdminLogsByAdmin", fields: [adminId], references: [id])
+  targetUser User @relation("AdminLogsTarget", fields: [targetUserId], references: [id])
+}
