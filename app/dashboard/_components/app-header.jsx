@@ -9,6 +9,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
 import { DarkModeToggle } from '@/components/DarkModeToggle'
+import Link from 'next/link'
 
 export default function AppHeader({
   title = 'Dashboard',
@@ -40,13 +41,15 @@ export default function AppHeader({
           </Button>
 
           {/* Settings */}
-          <Button
-            variant="ghost"
-            size="icon"
-            className="text-muted-foreground hover:text-foreground"
-          >
+          <Link href="/dashboard/settings">
+            <Button
+              variant="ghost"
+              size="icon"
+              className="text-muted-foreground hover:text-foreground"
+            >
             <Settings className="h-5 w-5" />
           </Button>
+          </Link>
 
           {/* User Menu */}
           <DropdownMenu>

@@ -15,14 +15,14 @@ import { educationalSchema } from "@/lib/schema";
 import { toast } from "sonner";
 import { useRouter, useSearchParams } from "next/navigation";
 import axios from "axios";
-import { useCallback, useState } from "react";
+import { Suspense, useCallback, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { degreeSpecializations } from "@/lib/constants";
 const years = Array.from({ length: 10 }, (_, i) =>
   (new Date().getFullYear() - i).toString(),
 );
 
-export default function EducationalBackgroundPage() {
+function EducationalBackgroundContent() {
   const navigate = useRouter();
   const [selectedDegree, setSelectedDegree] = useState("");
   const {
@@ -257,5 +257,13 @@ export default function EducationalBackgroundPage() {
         </div>
       </div>
     </main>
+  );
+}
+
+export default function EducationalBackgroundPage() {
+  return (
+    <Suspense fallback={<main className="min-h-screen bg-background" />}>
+      <EducationalBackgroundContent />
+    </Suspense>
   );
 }

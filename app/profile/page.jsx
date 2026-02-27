@@ -27,7 +27,7 @@ const EducationPanel = lazy(() =>
 const CACHE_KEY = "userData";
 const ONE_DAY = 24 * 60 * 60 * 1000;
 
-export default function ProfilePage() {
+function ProfilePageContent() {
   const searchParams = useSearchParams();
   const userId = searchParams.get("userId");
 
@@ -200,5 +200,13 @@ export default function ProfilePage() {
         </div>
       </main>
     </div>
+  );
+}
+
+export default function ProfilePage() {
+  return (
+    <Suspense fallback={<Loader message="Loading profile..." />}>
+      <ProfilePageContent />
+    </Suspense>
   );
 }

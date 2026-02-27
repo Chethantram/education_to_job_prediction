@@ -3,9 +3,16 @@ import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 const jwt = require("jsonwebtoken");
 
-const JWT_SECRET = process.env.JWT_SECRET || "supersecret";
+const JWT_SECRET = process.env.JWT_SECRET;
 
 export async function GET(req) {
+  if (!JWT_SECRET) {
+    return NextResponse.json(
+      { message: "Server misconfiguration: JWT_SECRET is missing" },
+      { status: 500 },
+    );
+  }
+
   const cookieStore = await cookies();
   const token = cookieStore.get("token")?.value;
   if (!token)

@@ -19,13 +19,13 @@ export default function AppSidebar({ userId, logoutHandler }) {
       icon: UserCircle,
     },
     {
-      label: "Predict Job Role",
-      href: "/predict",
+      label: "Analytics",
+      href: `/dashboard/analytics?userId=${userId}`,
       icon: Zap,
     },
     {
       label: "History",
-      href: "/dashboard/history",
+      href: `/dashboard/history?userId=${userId}`,
       icon: History,
     },
   ];

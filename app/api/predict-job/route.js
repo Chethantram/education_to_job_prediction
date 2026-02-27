@@ -1,33 +1,72 @@
 import prisma from "@/lib/prisma";
 import { NextResponse } from "next/server";
 
+function normalizeTopJobs(predictionResult) {
+  const topJobs = predictionResult?.top_5_jobs;
+  return Array.isArray(topJobs) ? topJobs : [];
+}
+
 export async function POST(req) {
   try {
     const body = await req.json();
-    const { userId, predictionResult, degree, specialization } = body;
+    const { userId, degree, specialization, cgpa, year_of_completion } = body;
 
-    if (!userId || !predictionResult || !degree || !specialization) {
+    if (!userId || !degree || !specialization) {
       return NextResponse.json(
-        {
-          error:
-            "Missing userId or predictionResult or degree or specialization",
-        },
+        { error: "Missing userId or degree or specialization" },
         { status: 400 },
       );
     }
-    console.log("server : ", userId, predictionResult, degree, specialization);
 
-    // Extract top 5 jobs and confidence scores
-    const topJobs = predictionResult.top_5_jobs;
+    let predictionResult = body.predictionResult;
 
-    // Create one row per prediction
+    // Preferred path: server-side call to FastAPI so Docker networking works reliably.
+    if (!predictionResult) {
+      const fastApiBase = process.env.FASTAPI_URL || "http://localhost:8000";
+
+      const fastApiResponse = await fetch(`${fastApiBase}/predict-job`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          degree,
+          specialization,
+          cgpa: Number(cgpa ?? 0),
+          year_of_completion: Number(year_of_completion ?? new Date().getFullYear()),
+        }),
+      });
+
+      if (!fastApiResponse.ok) {
+        const fastApiErrorText = await fastApiResponse.text();
+        return NextResponse.json(
+          {
+            error: "Prediction service request failed",
+            details: fastApiErrorText || "FastAPI returned a non-200 response",
+          },
+          { status: 502 },
+        );
+      }
+
+      predictionResult = await fastApiResponse.json();
+    }
+
+    const topJobs = normalizeTopJobs(predictionResult);
+
+    if (!topJobs.length) {
+      return NextResponse.json(
+        { error: "Prediction result does not contain top_5_jobs" },
+        { status: 400 },
+      );
+    }
+
     const records = await Promise.all(
       topJobs.map((job) =>
         prisma.predictionHistory.create({
           data: {
             userId,
-            predictedRoles: job.job, // single role
-            confidenceScores: String(job.confidence), // single score
+            predictedRoles: String(job.job ?? "Unknown"),
+            confidenceScores: String(job.confidence ?? 0),
             degree,
             specialization,
           },
@@ -36,7 +75,11 @@ export async function POST(req) {
     );
 
     return NextResponse.json(
-      { message: "Predictions saved successfully", records },
+      {
+        message: "Predictions saved successfully",
+        records,
+        predictionResult,
+      },
       { status: 200 },
     );
   } catch (error) {

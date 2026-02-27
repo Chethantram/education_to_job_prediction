@@ -70,8 +70,12 @@ export default function PublicHeader() {
       toast.error(err.response?.data?.message || "An error occurred during logout");
     }
   };
-if (!isLoading && user ) {
+if (!isLoading && user?.role === "USER") {
     navigate.push(`/dashboard?userId=${user.id}`);
+    return null; // or a loading spinner while redirecting
+  }
+else if (!isLoading && user?.role === "ADMIN") {
+    navigate.push(`/admin?userId=${user.id}`);
     return null; // or a loading spinner while redirecting
   }
 
