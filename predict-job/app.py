@@ -12,7 +12,7 @@ app = FastAPI()
 # add cors middleware to allow requests from frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # In production, specify your frontend URL
+    allow_origins=["*"], 
     allow_methods=["*"],
     allow_headers=["*"],
 )
